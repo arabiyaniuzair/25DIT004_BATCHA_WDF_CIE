@@ -1,0 +1,101 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background-color:#f2f2f2;
+    color:#333;
+}
+
+h1{
+    text-align:center;
+    background-color:#004080;
+    color:white;
+    padding:20px;
+}
+
+.navbar{
+    background-color:#222;
+    text-align:center;
+    padding:15px;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    margin:0 20px;
+}
+
+.navbar a:hover{
+    color:#00aaff;
+}
+
+section{
+    padding:30px;
+    margin:20px;
+    background-color:white;
+    border-radius:8px;
+}
+
+.paragraph{
+    text-align:center;
+    font-size:18px;
+}
+
+.Event-card{
+    margin-top:20px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background-color:#004080;
+    color:white;
+}
+
+th,td{
+    padding:12px;
+    text-align:center;
+}
+
+.Registration{
+    margin-top:30px;
+    padding:20px;
+    background-color:#eeeeee;
+    border-radius:8px;
+}
+
+input,select{
+    padding: 8px;
+    margin-left: 10px;
+}
+
+input[type="submit"],
+input[type="reset"]{
+    background-color:#004080;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    cursor:pointer;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover{
+    background-color:#0066cc;
+}
+
+.faq p{
+    padding:10px;
+}
+
+#Contact{
+    text-align:center;
+    background-color:#222;
+    color:white;
+}
